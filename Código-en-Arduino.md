@@ -1,4 +1,4 @@
-Esta parte del codigo se encarga de mandar mensajes por el puerto serial. En este caso se envian solo los primeros 7 conteos de un contador
+Este código se encarga de mandar mensajes por el puerto serial desde la tarjeta arduino a la Raspberry. En este caso se envían números consecutivos de un programa contador infinito. 
 
 <pre>
 <font color="#00979c">int</font> <font color="#000000">cont</font><font color="#434f54">=</font><font color="#000000">0</font><font color="#000000">;</font> <font color="#434f54">&#47;&#47;Inicio del contador</font>
