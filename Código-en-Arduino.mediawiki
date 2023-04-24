@@ -1,4 +1,4 @@
-# Manda mensajes por el puerto serial
+# Manda mensajes por el puerto serial en este caso se envian solo los primeros 7 conteos de un contador
 
 `int cont=0;
 
