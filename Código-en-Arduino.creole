@@ -1,18 +1,18 @@
 # Manda mensajes por el puerto serial en este caso se envian solo los primeros 7 conteos de un contador
 
-{{{int cont=0;}}}
+<pre>
+<font color="#00979c">int</font> <font color="#000000">cont</font><font color="#434f54">=</font><font color="#000000">0</font><font color="#000000">;</font> <font color="#434f54">&#47;&#47;Inicio del contador</font>
 
-{{{void setup(){}}}
-{{{  //iniciamos el puerto serie}}}
-{{{  Serial.begin(9600);}}}
-{{{}}}}
+<font color="#00979c">void</font> <font color="#5e6d03">setup</font><font color="#000000">(</font><font color="#000000">)</font><font color="#000000">{</font>
+ &nbsp;<b><font color="#d35400">Serial</font></b><font color="#434f54">.</font><font color="#d35400">begin</font><font color="#000000">(</font><font color="#000000">9600</font><font color="#000000">)</font><font color="#000000">;</font> <font color="#434f54">&#47;&#47;Iniciamos el puerto serie</font>
+<font color="#000000">}</font>
 
-{{{void loop(){}}}
-{{{  //Imprimimos el valor del contador}}}
-{{{  Serial.print("Contador: ");}}}
-{{{  Serial.println(cont);}}}
-{{{  }}}
-{{{  //incrementamos el contador y esperamos un segundo}}}
-{{{  cont++;}}}
-{{{  delay(1000);}}}
-{{{}`}}}
+<font color="#00979c">void</font> <font color="#5e6d03">loop</font><font color="#000000">(</font><font color="#000000">)</font><font color="#000000">{</font>
+ &nbsp;<font color="#434f54">&#47;&#47;Imprimimos el valor del contador</font>
+ &nbsp;<b><font color="#d35400">Serial</font></b><font color="#434f54">.</font><font color="#d35400">print</font><font color="#000000">(</font><font color="#005c5f">&#34;Contador: &#34;</font><font color="#000000">)</font><font color="#000000">;</font>
+ &nbsp;<b><font color="#d35400">Serial</font></b><font color="#434f54">.</font><font color="#d35400">println</font><font color="#000000">(</font><font color="#000000">cont</font><font color="#000000">)</font><font color="#000000">;</font> 
+ &nbsp;<font color="#000000">cont</font><font color="#434f54">++</font><font color="#000000">;</font><font color="#434f54">&#47;&#47;Incrementamos el contador y esperamos un segundo</font>
+ &nbsp;<font color="#d35400">delay</font><font color="#000000">(</font><font color="#000000">1000</font><font color="#000000">)</font><font color="#000000">;</font>
+<font color="#000000">}</font>
+
+</pre>
