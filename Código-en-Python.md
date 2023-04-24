@@ -1,0 +1,1 @@
+# Lee una cantidad definida de mensajes por el puerto serial y los imprime en terminal
