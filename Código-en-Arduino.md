@@ -5,7 +5,7 @@ Primeramente declaramos e inicializamos una variable "cont" que es de tipo enter
 int cont=0; //Inicio del contador
 </pre></body></html>
 
-Se define la función "setup" que se ejecuta una sola vez al inicio del programa. Aquí se inicia la comunicación serie con una velocidad de 9600 bits por segundo utilizando el método "begin" de la clase "Serial".
+Definimos para la función de "setup" que se pueda ejecutar una sola vez al inicio del programa. También es donde inicia la comunicación serial que tendrá una velocidad de 9600 bits por segundo con la ayuda del método "begin" de la clase "Serial".
 <html><body><pre>
 void setup(){
   //iniciamos el puerto serie
@@ -13,7 +13,7 @@ void setup(){
 }
 </pre></body></html>
 
-Se define la función "loop" que se ejecuta de forma repetitiva después de que la función "setup" haya terminado de ejecutarse. En este caso, se imprime el valor de la variable "cont" utilizando el método "print" y "println" de la clase "Serial" para imprimir la cadena de caracteres "Contador: " y el valor de "cont" en una nueva línea. Luego se incrementa el valor de "cont" en 1 y se espera un segundo utilizando la función "delay" antes de volver a ejecutar la función "loop".
+En la función "loop" vamos a ejecutar de forma repetitiva después de que la función "setup" haya terminado de ejecutarse, se va a imprimir el valor de la variable "cont" con el método "print" y "println" de la clase "Serial" para poder imprimir la cadena de caracteres "Contador: " y el valor de "cont" en una nueva línea. Finalmente se incrementa el valor de "cont" en 1 y se espera un segundo utilizando la función "delay" antes de volver a ejecutar la función "loop".
 <html><body><pre>
 void loop(){
   //Imprimimos el valor del contador
