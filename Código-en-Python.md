@@ -1,6 +1,6 @@
 Este programa lee una cantidad definida de líneas de entrada por el puerto serial y los imprime en terminal. La cantidad de líneas a leer es definida por el usuario dentro del ciclo, puesto que el ciclo con el que se envían los datos desde el arduino es un "LOOP" infinito. 
 
-**Código empleado: **
+**Código empleado:**
 Se importa la librería "serial" que permite la comunicación serie con dispositivos.
 <html><body><pre>
 #Importamos las librerias
