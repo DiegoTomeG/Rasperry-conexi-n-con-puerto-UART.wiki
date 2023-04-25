@@ -1,7 +1,7 @@
 Como parte del hardware empleado en esta actividad se tienen: 
 * Tarjeta Raspberry pi 4
 * Tarjeta arduino UNO
-* Cable de alimentación por USB ardiono
+* Cable de alimentación por USB arduino
 
 El procedimiento a seguir es únicamente conectar el cable de alimentación al arduino y la Raspberry con el puerto de alimentación y USB respectivamente. La tarjeta arduino ya debió haber sido programada antes de ser conectada a la Raspberry. 
 
