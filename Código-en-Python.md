@@ -29,4 +29,5 @@ A continuación se puede observar nuestra ejecución del programa con la termina
 
 ![Codigo de phyton](https://user-images.githubusercontent.com/94876975/234134684-a26c8d54-7c77-4778-99a6-0fadeaa9f3a0.jpeg)
 
-También para demostrar mejor la funcionalidad de como esque se van imprimiendo cada uno de los caracteres, grabamos un video en el cual se observa la ejecución del programa de manera que se observa que se va imprimiendo número por número hasta llegar al bucle de 7 veces, es decir, al número del contador del 6: 
+También para demostrar mejor la funcionalidad de como esque se van imprimiendo cada uno de los caracteres, grabamos un video en el cual se observa la ejecución del programa de manera que se observa que se va imprimiendo número por número hasta llegar al bucle de 7 veces, es decir, al número del contador del 6: https://youtu.be/N51tc5QI7DM
+
